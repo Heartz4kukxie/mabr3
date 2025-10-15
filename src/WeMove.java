@@ -42,10 +42,12 @@ public class    WeMove {
             }
             System.out.println();
         }
-
+        System.out.println();
+        System.out.println();
+        //code for matrix w random values
 //commit
 
-        // Usin random values
+        // Using random values
         int[][] array = new int[3][4];
         for (int k = 0; k < array.length; k++) {
             for (int t = 0; t < array[k].length; t++) {
