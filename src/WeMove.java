@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class weMove {
+public class    WeMove {
     public static void main(String[] args) {
 
 //        int[][] matrix = new int[5][5];
@@ -44,5 +44,14 @@ public class weMove {
         }
 
 //commit
+
+        // Usin random values
+        int[][] array = new int[3][4];
+        for(int k = 0; k < array.length; k++){
+            for(int t = 0; t < array[k].length; t++){
+                array[k][t] = (int)(Math.random()* 10)+1;
+
+            }
+        }
     }
 }
